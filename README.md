@@ -1,0 +1,1 @@
+This project investigates the effect of varying the loss function in physics-informed neural networks for the heat equation. While the L2 loss function outperforms the L1 and L-infinity loss functions, the Sobolev loss function, though slightly more computationally expensive is significantly more accurate.
